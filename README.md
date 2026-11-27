@@ -1,6 +1,6 @@
 # Atmospheric stagnation and PM2.5 change rates in Seoul, 2024
 
-Suhyun Min, Ewha Womans University. Individual course project (2025); code revised and re-run in 2026.
+Suhyun Min, Ewha Womans University.
 
 ## Overview
 
